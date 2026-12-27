@@ -8,6 +8,6 @@ This project holds one extra video that is not in that plan yet:
 
 | Video | Status |
 |---|---|
-| [The 1755 Earthquake That Shook Europe's Faith](videos/01-lisbon-1755/) | Script, voice and thumbnail ready, needs 8 pictures. No publish date |
+| [The 1755 Earthquake That Shook Europe's Faith](videos/01-lisbon-1755/) | Script, voice and thumbnail ready, needs 8 pictures. On hold until after 23 January 2027 |
 
 **Next:** [steps for the Lisbon video](videos/01-lisbon-1755/5-your-steps.md)

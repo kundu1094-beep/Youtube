@@ -1,4 +1,4 @@
-"""Reads 1-script.md aloud into voice/1.mp3 ... 8.mp3 (Kokoro, British man, free, Apache 2.0).
+"""Reads 1-script.md aloud into voice/1.mp3 ... 8.mp3 (Kokoro, af_heart, the channel voice, free, Apache 2.0).
 
 Needs: pip install kokoro-onnx soundfile, plus kokoro-v1.0.onnx (as kokoro.onnx) and
 voices-v1.0.bin (as voices.bin) from the kokoro-onnx GitHub releases, in the current folder.
@@ -31,7 +31,7 @@ for part in re.split(r'^### ',body,flags=re.M)[1:]:
     n=int(part.split('.')[0]); paras=[l.strip() for l in part.splitlines()[1:] if l.strip() and not l.startswith('`')]
     o=[]
     for p in paras:
-        a,sr=say(p.replace('"',''),'bm_george','en-gb'); o+=[a,np.zeros(int(sr*.55),dtype=a.dtype)]
+        a,sr=say(p.replace('"',''),'af_heart','en-us'); o+=[a,np.zeros(int(sr*.55),dtype=a.dtype)]
     a=np.concatenate(o[:-1]); sf.write(f'{P}/voice/{n}.mp3',a,sr); tot+=len(a)/sr
     print(n,len(paras),'paras',round(len(a)/sr,1),'s')
 print('total',round(tot,1))
