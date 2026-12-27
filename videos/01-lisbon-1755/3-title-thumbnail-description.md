@@ -34,6 +34,8 @@ PICTURES
 Drawing of the Paço da Ribeira, attributed to Francisco Zuzarte. Photo by Pedro Ribeiro Simões, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), cropped and animated.
 Tsunami animation: Pacific Tsunami Warning Center (NOAA).
 All other pictures: public domain, via Wikimedia Commons.
+
+Narration voice is AI-generated (Kokoro). Script researched and written by Earth & Us.
 ```
 
 ## Tags
