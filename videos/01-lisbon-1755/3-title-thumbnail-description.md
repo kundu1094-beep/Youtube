@@ -10,10 +10,7 @@ Backups:
 
 ## Thumbnail
 
-- **Background:** picture 2 (the Glama painting), zoomed in so the angel with the sword and the ruins both show
-- **Words:** WHY US? (very large, white with a dark edge, on the emptiest side)
-- **Keep the bottom right corner empty.** YouTube puts the video length there.
-- **Test:** shrink it to the size of a postage stamp. If you can't read it, make the words bigger.
+Ready to use: `thumbnail.jpg` (made from the 1755 engraving, colored to look like fire).
 
 ## Description (copy and paste)
 
