@@ -4,6 +4,6 @@ How nature changed history. YouTube: [@earthandushistory](https://www.youtube.co
 
 | # | Video | Status |
 |---|---|---|
-| 1 | [The 1755 Earthquake That Shook Europe's Faith](videos/01-lisbon-1755/) | Script ready, needs voice recording |
+| 1 | [The 1755 Earthquake That Shook Europe's Faith](videos/01-lisbon-1755/) | Script, voice and thumbnail ready, needs 8 pictures |
 
-**Start here:** [your steps for video 1](videos/01-lisbon-1755/5-your-steps.md)
+**Start here:** [your steps for the Lisbon video](videos/01-lisbon-1755/5-your-steps.md)
